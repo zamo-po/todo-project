@@ -1,0 +1,24 @@
+<h1>Lista de Tareas</h1>
+
+<form method="POST">
+  <input name="title" placeholder="Título de tarea" required>
+  <select name="priority">
+    <option value="3">Alta</option>
+    <option value="2" selected>Media</option>
+    <option value="1">Baja</option>
+  </select>
+  <button>Agregar</button>
+</form>
+
+<ul>
+{% for task in tasks %}
+  <li>
+    {% if task.done %}<s>{{ task.title }}</s>{% else %}{{ task.title }}{% endif %}
+    [P: {{ task.priority }}]
+    {% if not task.done %}
+      <a href="?done={{ task.id }}">✔</a>
+    {% endif %}
+    <a href="?delete={{ task.id }}">🗑️</a>
+  </li>
+{% endfor %}
+</ul>

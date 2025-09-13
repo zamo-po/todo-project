@@ -1,0 +1,11 @@
+{
+    "name": "bruno/todo-php",
+    "autoload": {
+        "psr-4": {
+            "Todo\\": "src/"
+        }
+    },
+    "require": {
+        "twig/twig": "^3.0"
+    }
+}
