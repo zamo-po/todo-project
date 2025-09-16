@@ -22,4 +22,4 @@ php -S localhost:8000 -t public
 
 ---
 
-Desarrollado por Bruno con ❤️ y PHP.
+Desarrollado por Bruno con ❤️ (...a veces) y PHP.
